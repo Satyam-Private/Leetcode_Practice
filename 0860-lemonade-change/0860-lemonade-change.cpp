@@ -1,37 +1,35 @@
 class Solution {
 public:
     bool lemonadeChange(vector<int>& bills) {
-        // sort(bills.begin() , bills.end()); 
-
-        int five_d = 0, ten_d = 0, twenty_d = 0; 
+        int fCounter = 0; 
+        int tenCounter = 0; 
+        
 
         for(int i = 0; i < bills.size(); i++){
             if(bills[i] == 5){
-                five_d++; 
+                fCounter++; 
             }
-
             else if(bills[i] == 10){
-                if(five_d >= 1){
-                    five_d--; 
-                    ten_d++; 
-                }
-                else{
-                    return false; 
-                }
+                if(fCounter == 0) {
+                    return false;
+                }  
+                tenCounter++; 
+                fCounter--; 
             }
             else{
-                if(five_d >= 1 && ten_d >= 1){
-                    five_d--; 
-                    ten_d--;
-                    twenty_d++; 
+                if(tenCounter >= 1 && fCounter >=1){
+                    tenCounter--; 
+                    fCounter--; 
                 }
-                else if(ten_d == 0 && five_d >= 3){
-                    five_d -= 3; 
+                else if(fCounter >= 3){
+                    fCounter -= 3; 
                 }
-                else return false;
+                else{
+                    return false;
+                }
             }
         }
 
-        return true; 
+        return true;
     }
 };
