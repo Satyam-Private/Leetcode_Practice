@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0213-house-robber-ii) |
 | [0238-product-of-array-except-self](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0303-range-sum-query-immutable) |
+| [0322-coin-change](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0509-fibonacci-number) |
@@ -463,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0322-coin-change](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0322-coin-change) |
 ## Binary Tree
 |  |
 | ------- |
@@ -658,9 +661,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0494-target-sum) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
