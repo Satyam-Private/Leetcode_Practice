@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0063-unique-paths-ii) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0045-jump-game-ii) |
+| [0053-maximum-subarray](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0063-unique-paths-ii) |
@@ -558,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0053-maximum-subarray) |
 | [0347-top-k-frequent-elements](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0347-top-k-frequent-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Segment Tree
