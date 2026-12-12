@@ -1,19 +1,29 @@
 class StockSpanner {
 public:
-    vector<int> prices; 
+    stack<pair<int,int>> st; 
     StockSpanner() {
         
     }
     
-    int next(int price) {
-        prices.push_back(price); 
+    int next(int price) { 
         int count = 0; 
-        for(int i = prices.size() - 1; i >= 0; i--){
-            if(prices[i] > price){
-                break; 
-            }
-            count++; 
+        
+        if(st.empty()){
+            st.push({price , 1}); 
+            return 1;
         }
+        else{
+            count = 1; 
+            while(!st.empty() && price >= st.top().first){
+                count += st.top().second; 
+                st.pop(); 
+            }
+
+            
+                st.push({price , count}); 
+            
+        }
+
         return count; 
     }
 };
