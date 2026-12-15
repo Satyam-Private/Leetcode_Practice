@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0485-max-consecutive-ones](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0518-coin-change-ii) |
