@@ -544,6 +544,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/3483-unique-3-digit-even-numbers) |
@@ -729,4 +730,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0703-kth-largest-element-in-a-stream) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
