@@ -669,6 +669,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0619-biggest-single-number](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0619-biggest-single-number) |
 | [0627-swap-sex-of-employees](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0627-swap-sex-of-employees) |
 | [1045-customers-who-bought-all-products](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/1045-customers-who-bought-all-products) |
+| [1070-product-sales-analysis-iii](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/1070-product-sales-analysis-iii) |
 | [1075-project-employees-i](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/1075-project-employees-i) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1164-product-price-at-a-given-date](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/1164-product-price-at-a-given-date) |
