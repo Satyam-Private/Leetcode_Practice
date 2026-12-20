@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0680-valid-palindrome-ii) |
 | [0763-partition-labels](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0763-partition-labels) |
+| [0876-middle-of-the-linked-list](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0881-boats-to-save-people) |
 | [0925-long-pressed-name](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0925-long-pressed-name) |
 | [0977-squares-of-a-sorted-array](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0977-squares-of-a-sorted-array) |
@@ -766,4 +767,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0328-odd-even-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Satyam-Private/Leetcode_Practice/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
